@@ -7,6 +7,6 @@ Otra oportunidad....
 ---
 ## Por hacer.
 ---
-- [ ] Hacer andar el log.
+- [x] Hacer andar el log.
 - [ ] Clonar el repositorio
 ---
