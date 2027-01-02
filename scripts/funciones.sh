@@ -3,6 +3,10 @@
 #	Variables
 dir_logs="/home/ed/ddaPM2/logs/"
 arc_logs="${dir_logs}/despliegue.log"
+#	Variables
+repo_dest="/home/ed/app/"
+url_repo="https://github.com/roxsross/devops-static-web.git"
+rama_repo="ecommerce-ms"
 
 validar_carpeta_logs(){
 	if [ -d "$dir_logs" ]; then
@@ -35,13 +39,11 @@ log() {
 }
 
 clonado_repositorio(){
-	if [ -d "$repo_dest" ]; then
-	  log "ERROR" "La carpeta destino ya existe, eliminandola para volver a generarla"
-	  #rm -rf "$repo_dest"
-	  log "INFO" "Carpeta eliminada"  
-	  export GIT_TERMINAL_PROMPT=0
-	  log "INFO" "Clonando repositorio"
-	  git clone -q -b "$rama_repo" "$url_repo" "$repo_dest" &>/dev/null
-	  log "INFO" "Repositorio clonado"
-	fi
+	log "INFO" "La carpeta destino ya existe, eliminandola para volver a generarla"
+	rm -rf "$repo_dest"
+	log "INFO" "Carpeta eliminada"  
+	export GIT_TERMINAL_PROMPT=0
+	log "INFO" "Clonando repositorio"
+	git clone -q -b "$rama_repo" "$url_repo" "$repo_dest" &>/dev/null
+	log "INFO" "Repositorio clonado"
 }
