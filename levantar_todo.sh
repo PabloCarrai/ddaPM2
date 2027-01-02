@@ -9,7 +9,7 @@
 if [[ "$EUID" -eq 0 ]]; then
   echo " Chequeando carpeta de logs"
   validar_carpeta_logs
-  echo " Chequeando arhcivo de logs"
+  echo " Chequeando archivo de logs"
   validar_archivo_logs
 else
   echo "Necesitas permisos sudo para poder hacer andar esto...."
