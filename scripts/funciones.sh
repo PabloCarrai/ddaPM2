@@ -37,7 +37,7 @@ log() {
 clonado_repositorio(){
 	if [ -d "$repo_dest" ]; then
 	  log "ERROR" "La carpeta destino ya existe, eliminandola para volver a generarla"
-	  rm -rf "$repo_dest"
+	  #rm -rf "$repo_dest"
 	  log "INFO" "Carpeta eliminada"  
 	  export GIT_TERMINAL_PROMPT=0
 	  log "INFO" "Clonando repositorio"
