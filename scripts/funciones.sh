@@ -18,7 +18,7 @@ validar_archivo_logs(){
 	if [ -f "$arc_logs" ]; then
 	  echo "El archivo existe"
 	else
-	  echo "No existe o no es un archivo regular"
+	  echo "Creando el archivo de logs..."
 	  touch "$arc_logs"
 	  chown ed:ed "$arc_logs"
 	  chmod 0664 "$arc_logs"
