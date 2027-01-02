@@ -46,4 +46,8 @@ clonado_repositorio(){
 	log "INFO" "Clonando repositorio"
 	git clone -q -b "$rama_repo" "$url_repo" "$repo_dest" &>/dev/null
 	log "INFO" "Repositorio clonado"
+	log "----" "Seteando los permisos sobre el destino del repositorio"
+        chown -R ed:ed "$repo_dest"
+        chmod -R 0755 "$repo_dest"
+	log "INFO" "Listo, permisos como corresponde"
 }
