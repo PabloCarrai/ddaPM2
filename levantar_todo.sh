@@ -1,7 +1,7 @@
 #!/bin/bash
 
 #	Importando las funciones desde otro lado
-. ./home/ed/ddaPM2/scripts/funciones.sh
+. /home/ed/ddaPM2/scripts/funciones.sh
 
 
 
