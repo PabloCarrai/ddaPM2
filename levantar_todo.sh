@@ -11,6 +11,7 @@ if [[ "$EUID" -eq 0 ]]; then
   validar_carpeta_logs
   echo " Chequeando archivo de logs"
   validar_archivo_logs
+  log "INFO" "Funciones de log aseguradas..."
 else
   echo "Necesitas permisos sudo para poder hacer andar esto...."
   exit 1
