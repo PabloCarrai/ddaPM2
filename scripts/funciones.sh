@@ -24,3 +24,13 @@ validar_archivo_logs(){
 	  chmod 0664 "$arc_logs"
 	fi
 }
+
+log() {
+    local NIVEL="$1"
+    local MENSAJE="$2"
+    local FECHA
+    FECHA=$(date "+%Y-%m-%d %H:%M:%S")
+    echo "[$FECHA] [$NIVEL] $MENSAJE" >> "$arc_logs"
+    echo "$MENSAJE"
+}
+
