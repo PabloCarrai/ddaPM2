@@ -20,7 +20,7 @@ validar_archivo_logs(){
 	else
 	  echo "No existe o no es un archivo regular"
 	  touch "$arc_logs"
-	  chown ed:ed "$dir_logs"
-	  chmod 0664 "$dir_logs"
+	  chown ed:ed "$arc_logs"
+	  chmod 0664 "$arc_logs
 	fi
 }
