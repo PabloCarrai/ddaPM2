@@ -1,0 +1,17 @@
+#!/bin/bash
+
+#	Importando las funciones desde otro lado
+. ./home/ed/ddaPM2/scripts/funciones.sh
+
+
+
+#	Necesito permisos sudo
+if [[ "$EUID" -eq 0 ]]; then
+  echo " Chequeando carpeta de logs"
+  validar_carpeta_logs
+  echo " Chequeando arhcivo de logs"
+  validar_archivo_logs
+else
+  echo "Necesitas permisos sudo para poder hacer andar esto...."
+  exit 1
+fi
