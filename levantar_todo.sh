@@ -12,6 +12,9 @@ if [[ "$EUID" -eq 0 ]]; then
   echo " Chequeando archivo de logs"
   validar_archivo_logs
   log "INFO" "Funciones de log aseguradas..."
+  log "----" "------------------------------"
+  log "INFO" "Clonando Repositorio"
+  clonado_repositorio
 else
   echo "Necesitas permisos sudo para poder hacer andar esto...."
   exit 1
